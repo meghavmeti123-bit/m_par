@@ -9,7 +9,8 @@ if __name__=='__main__':
  vehicle = sys.argv[1]
  hours = int(sys.argv[2])
  num= int(sys.argv[3])
- print("vehicle: ",vehicle)
+ print("vehicle type: ",vehicle)
+
  print("hours: ",hours)
- print("vehicle num:",num)
+ print("vehicle num plate:",num)
  print("total parking fee: ",fee(vehicle,hours))
